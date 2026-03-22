@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>致和堂 · 曾东萌中医诊所</title>
+  <meta name="description" content="曾东萌中医诊所，传承中医智慧，专注内科、针灸、推拿、骨伤等特色诊疗服务">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========== 导航 ========== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">☯</div>
+      <div>
+        <span class="logo-name">致和堂</span>
+        <span class="logo-tag">中医诊所</span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="#home" class="nav-link active">首页</a>
+      <a href="#services" class="nav-link">诊疗服务</a>
+      <a href="#doctors" class="nav-link">医师团队</a>
+      <a href="#about" class="nav-link">关于我们</a>
+      <a href="#contact" class="nav-link">联系我们</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:16px;">
+      <a href="#booking" class="header-cta">在线预约</a>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- 移动菜单 -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-nav">
+    <a href="#home" class="mobile-nav-link">首页</a>
+    <a href="#services" class="mobile-nav-link">诊疗服务</a>
+    <a href="#doctors" class="mobile-nav-link">医师团队</a>
+    <a href="#about" class="mobile-nav-link">关于我们</a>
+    <a href="#contact" class="mobile-nav-link">联系我们</a>
+    <a href="#booking" class="mobile-nav-link mobile-nav-cta">立即预约挂号</a>
+  </nav>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="hero-decor">
+    <div class="decor-circle c1"></div>
+    <div class="decor-circle c2"></div>
+    <div class="decor-circle c3"></div>
+    <div class="decor-circle c4"></div>
+  </div>
+
+  <div class="container hero-inner">
+    <!-- 左侧文字 -->
+    <div class="hero-text">
+      <div class="hero-badge">传承中医智慧 &nbsp;·&nbsp; 守护健康人生</div>
+      <h1 class="hero-title">颐<span style="font-size:.7em">元</span>堂<br><em>中医诊所</em></h1>
+      <p class="hero-desc">百年中医世家，辨证论治、一人一方。<br>用传统智慧与现代医学，守护每一份健康。</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary btn-lg">立即预约</a>
+        <a href="#services" class="btn btn-outline btn-lg">了解服务</a>
+      </div>
+      <p class="hero-note">已有 50,000+ 患者选择致和堂</p>
+    </div>
+
+    <!-- 右侧视觉 -->
+    <div class="hero-visual">
+      <div class="hero-circle-bg">
+        <div class="hero-circle-inner">
+          <span class="hero-tcm-symbol">☯</span>
+          <span class="hero-tcm-text">致和堂</span>
+        </div>
+      </div>
+      <!-- 浮动卡片 -->
+      <div class="hero-float-card fc1">
+        <span class="fc-icon">🩺</span>
+        <div class="fc-text">
+          <strong>主任医师坐诊</strong>
+          <span>30年临床经验</span>
+        </div>
+      </div>
+      <div class="hero-float-card fc2">
+        <span class="fc-icon">🌿</span>
+        <div class="fc-text">
+          <strong>道地药材</strong>
+          <span>源头可溯 · 品质严控</span>
+        </div>
+      </div>
+      <div class="hero-float-card fc3">
+        <span class="fc-icon">⭐</span>
+        <div class="fc-text">
+          <strong>98% 好评率</strong>
+          <span>口碑相传 · 值得信赖</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部统计 -->
+  <div class="container" style="margin-top:80px;padding-bottom:60px;">
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-num"><span class="stat-num-val" data-target="30">0</span><span class="stat-unit">年</span></div>
+        <div class="stat-label">从业经验</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span class="stat-num-val" data-target="50000">0</span><span class="stat-unit">+</span></div>
+        <div class="stat-label">服务患者</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span class="stat-num-val" data-target="8">0</span><span class="stat-unit">位</span></div>
+        <div class="stat-label">资深医师</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span class="stat-num-val" data-target="98">0</span><span class="stat-unit">%</span></div>
+        <div class="stat-label">好评率</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>向下滑动</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ========== 特色 ========== -->
+<section class="section features-section" id="features">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">为什么选择我们</p>
+      <h2 class="section-title">中医世家 &nbsp;·&nbsp; 匠心传承</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">🌿</div>
+        <h3>道地药材</h3>
+        <p>精选上等中药材，源头可溯，质量严控，确保疗效与安全</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📜</div>
+        <h3>经典传承</h3>
+        <p>继承《黄帝内经》《伤寒杂病论》等经典，结合现代临床实践</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔬</div>
+        <h3>中西结合</h3>
+        <p>传统辨证论治基础上，融合现代检测手段，提升诊断精准度</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🤝</div>
+        <h3>一人一方</h3>
+        <p>根据体质、病因、病程，制定个性化治疗方案</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 诊疗服务 ========== -->
+<section class="section services-section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">诊疗项目</p>
+      <h2 class="section-title">专业诊疗 &nbsp;·&nbsp; 标本兼治</h2>
+    </div>
+    <div class="services-tabs">
+      <button class="service-tab active" data-tab="all">全部</button>
+      <button class="service-tab" data-tab="internal">内科</button>
+      <button class="service-tab" data-tab="acupuncture">针灸推拿</button>
+      <button class="service-tab" data-tab="bone">骨伤科</button>
+      <button class="service-tab" data-tab="women">妇科</button>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- ========== 医师团队 ========== -->
+<section class="section doctors-section" id="doctors">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">医师团队</p>
+      <h2 class="section-title">名医荟萃 &nbsp;·&nbsp; 仁心仁术</h2>
+    </div>
+    <div class="doctors-grid" id="doctorsGrid"></div>
+  </div>
+</section>
+
+<!-- ========== 就诊流程 ========== -->
+<section class="section process-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">就诊指南</p>
+      <h2 class="section-title">轻松就诊 &nbsp;·&nbsp; 四步搞定</h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-num">01</div>
+        <div class="step-icon">📋</div>
+        <h3>在线预约</h3>
+        <p>选择科室与医师，填写基本信息，预约就诊时间</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">02</div>
+        <div class="step-icon">🩺</div>
+        <h3>到店候诊</h3>
+        <p>按预约时间到馆，工作人员核对信息后安排候诊</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">03</div>
+        <div class="step-icon">📝</div>
+        <h3>诊断治疗</h3>
+        <p>医师四诊合参，辨证论治，制定个性化治疗方案</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">04</div>
+        <div class="step-icon">💊</div>
+        <h3>跟进调理</h3>
+        <p>疗程结束，定期复诊，持续跟踪健康状况</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 患者评价 ========== -->
+<section class="section testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">患者心声</p>
+      <h2 class="section-title">口碑相传 &nbsp;·&nbsp; 真情流露</h2>
+    </div>
+    <div class="testimonials-track" id="testimonialsTrack"></div>
+    <div class="testimonials-dots" id="testimonialsDots"></div>
+  </div>
+</section>
+
+<!-- ========== 在线预约 ========== -->
+<section class="section booking-section" id="booking">
+  <div class="container">
+    <div class="booking-wrapper">
+      <div class="booking-info">
+        <p class="section-eyebrow">在线预约</p>
+        <h2 class="section-title">预约挂号 &nbsp;·&nbsp; 轻松就诊</h2>
+        <p class="booking-desc">填写以下信息提交预约申请，<br>工作人员将在 <strong style="color:var(--gold-light)">2 小时内</strong>与您联系确认。</p>
+        <div class="booking-contacts">
+          <div class="booking-contact">
+            <span class="booking-contact-icon">📞</span>
+            <div>
+              <p class="booking-contact-label">咨询热线</p>
+              <p class="booking-contact-value">010-8888-6666</p>
+            </div>
+          </div>
+          <div class="booking-contact">
+            <span class="booking-contact-icon">📍</span>
+            <div>
+              <p class="booking-contact-label">医馆地址</p>
+              <p class="booking-contact-value">北京市朝阳区东大桥路88号</p>
+            </div>
+          </div>
+          <div class="booking-contact">
+            <span class="booking-contact-icon">⏰</span>
+            <div>
+              <p class="booking-contact-label">营业时间</p>
+              <p class="booking-contact-value">周一至周日 &nbsp;08:30 – 18:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="booking-form-wrap">
+        <h3 class="form-title">预约信息</h3>
+        <form id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="patientName">患者姓名 <span class="required">*</span></label>
+              <input type="text" id="patientName" placeholder="请输入姓名" required>
+            </div>
+            <div class="form-group">
+              <label for="patientPhone">联系电话 <span class="required">*</span></label>
+              <input type="tel" id="patientPhone" placeholder="请输入手机号" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="patientGender">性别</label>
+              <select id="patientGender">
+                <option value="">请选择</option>
+                <option value="male">男</option>
+                <option value="female">女</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="patientAge">年龄</label>
+              <input type="number" id="patientAge" placeholder="年龄" min="1" max="120">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="deptSelect">就诊科室 <span class="required">*</span></label>
+              <select id="deptSelect" required>
+                <option value="">请选择科室</option>
+                <option value="internal">中医内科</option>
+                <option value="acupuncture">针灸推拿科</option>
+                <option value="bone">骨伤科</option>
+                <option value="derma">皮肤科</option>
+                <option value="women">妇科</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="doctorSelect">指定医师</label>
+              <select id="doctorSelect">
+                <option value="">不指定（系统分配）</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bookingDate">期望就诊日期 <span class="required">*</span></label>
+            <input type="date" id="bookingDate" required>
+          </div>
+          <div class="form-group">
+            <label for="symptoms">主要症状描述</label>
+            <textarea id="symptoms" rows="3" placeholder="请简要描述您的主要症状或希望解决的健康问题"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn" style="margin-top:8px">
+            <span class="btn-text">提交预约</span>
+            <span class="btn-loading" style="display:none">提交中...</span>
+          </button>
+          <p class="form-note">提交即表示同意《患者知情同意书》及隐私条款</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 关于我们 ========== -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="about-wrapper">
+      <div class="about-visual">
+        <div class="about-img-frame">
+          <span class="about-img-inner-text">☯</span>
+          <span style="font-family:var(--font-display);font-size:.9rem;letter-spacing:6px;color:var(--jade);opacity:.6;">致和堂</span>
+        </div>
+        <div class="about-year-badge">🏥 始于 1994 年</div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">关于致和堂</p>
+        <h2 class="section-title left">百年传承 &nbsp;·&nbsp; 守正创新</h2>
+        <p class="about-text">致和堂始创于1994年，由曾东萌先生创办。医馆以"致中和，得长生"为宗旨，坚守"辨证论治、一人一方"的传统中医精髓。</p>
+        <p class="about-text">三十年来，致和堂服务患者超过五万人次，积累了大量疑难杂症的诊疗经验。医馆现有主任医师4人、副主任医师3人、主治医师5人，均具有十年以上临床经验。</p>
+        <div class="about-values">
+          <div class="about-value">
+            <strong>宗旨</strong>
+            <span>致中和 &nbsp;德日新</span>
+          </div>
+          <div class="about-value">
+            <strong>理念</strong>
+            <span>辨证论治 &nbsp;一人一方</span>
+          </div>
+          <div class="about-value">
+            <strong>使命</strong>
+            <span>传承中医 &nbsp;守护健康</span>
+          </div>
+        </div>
+          <div class="about-value">
+            <strong>理念</strong>
+            <span>辨证论治 辨证论治 &nbsp;一人一方nbsp;一人一方</span>
+          </div>
+          <div class="about-value">
+            <strong>使命</strong>
+            <span>传承中医 传承中医 &nbsp;守护健康nbsp;守护健康</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 联系方式 ========== -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">联系我们</p>
+      <h2 class="section-title">到访就诊 &nbsp;·&nbsp; 随时联系</h2>
+    </div>
+    <div class="contact-cards">
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">📍</div>
+        <h3>医馆地址</h3>
+        <p>北京市朝阳区东大桥路88号<br>致和堂中医诊所<br>地铁6号线东大桥站A口</p>
+        <a href="#" class="contact-link">查看地图 →</a>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">📞</div>
+        <h3>咨询热线</h3>
+        <p>010-8888-6666<br>158-8888-8888（微信同号）</p>
+        <a href="tel:010-8888-6666" class="contact-link">立即拨打 →</a>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-card-icon">⏰</div>
+        <h3>营业时间</h3>
+        <p>周一至周日：08:30 – 18:00<br>法定节假日正常营业<br>春节期间除外</p>
+        <a href="#booking" class="contact-link">在线预约 →</a>
+      </div>
+    </div>
+    <div class="contact-map">
+      <span style="font-size:2.5rem;opacity:.3">🗺️</span>
+      <span>嵌入百度/高德地图后显示</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 页脚 ========== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-mark">☯</div>
+          <span class="footer-logo-name">致和堂</span>
+        </div>
+        <p class="footer-desc">传承百年中医智慧<br>用心守护每一份健康</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" title="微信公众号">💬</a>
+          <a href="#" class="social-btn" title="微信小程序">📱</a>
+          <a href="#" class="social-btn" title="抖音">🎵</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>快速链接</h4>
+          <a href="#services">诊疗服务</a>
+          <a href="#doctors">医师团队</a>
+          <a href="#booking">在线预约</a>
+          <a href="#about">关于我们</a>
+        </div>
+        <div class="footer-col">
+          <h4>科室分类</h4>
+          <a href="#">中医内科</a>
+          <a href="#">针灸推拿</a>
+          <a href="#">骨伤科</a>
+          <a href="#">妇科</a>
+        </div>
+        <div class="footer-col">
+          <h4>联系我们</h4>
+          <p>📞 010-8888-6666</p>
+          <p>📍 北京朝阳东大桥路88号</p>
+          <p>⏰ 08:30 – 18:00</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 致和堂中医诊所 &nbsp;|&nbsp; 京ICP备12345678号</p>
+      <p>本站信息仅供参考，如有不适请及时就医</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== 后台入口 ========== -->
+<div class="admin-fab">
+  <button class="admin-fab-btn" id="adminFabBtn" title="管理后台">⚙</button>
+</div>
+
+<!-- ========== 后台面板 ========== -->
+<div class="admin-overlay" id="adminOverlay">
+  <div class="admin-panel">
+    <div class="admin-head">
+      <h3>🖥️ 诊所运营后台</h3>
+      <button class="admin-close" id="adminClose">✕</button>
+    </div>
+    <div class="admin-tabs">
+      <button class="admin-tab active" data-tab="dashboard">📊 总览</button>
+      <button class="admin-tab" data-tab="appointments">📋 预约</button>
+      <button class="admin-tab" data-tab="doctors-mgr">👨‍⚕️ 医师</button>
+      <button class="admin-tab" data-tab="stats">📈 统计</button>
+    </div>
+
+    <!-- 总览 -->
+    <div class="admin-body active" id="tab-dashboard">
+      <div class="admin-kpis">
+        <div class="kpi-card">
+          <span class="kpi-icon">📋</span>
+          <div><p class="kpi-num" id="kpiBookings">0</p><p class="kpi-label">今日预约</p></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">👥</span>
+          <div><p class="kpi-num" id="kpiPatients">0</p><p class="kpi-label">今日患者</p></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">💰</span>
+          <div><p class="kpi-num" id="kpiRevenue">¥0</p><p class="kpi-label">本月收入</p></div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-icon">⭐</span>
+          <div><p class="kpi-num">98%</p><p class="kpi-label">好评率</p></div>
+        </div>
+      </div>
+      <div class="admin-chart-area">
+        <p>📊 预约趋势</p>
+        <div class="chart-placeholder">接入 ECharts 后显示图表</div>
+      </div>
+    </div>
+
+    <!-- 预约管理 -->
+    <div class="admin-body" id="tab-appointments">
+      <div class="admin-toolbar">
+        <input type="text" id="searchAppointments" placeholder="搜索患者姓名 / 手机号" class="admin-search">
+        <select id="filterDept" class="admin-select">
+          <option value="">全部科室</option>
+          <option value="internal">中医内科</option>
+          <option value="acupuncture">针灸推拿</option>
+          <option value="bone">骨伤科</option>
+          <option value="derma">皮肤科</option>
+          <option value="women">妇科</option>
+        </select>
+        <select id="filterStatus" class="admin-select">
+          <option value="">全部状态</option>
+          <option value="pending">待确认</option>
+          <option value="confirmed">已确认</option>
+          <option value="completed">已完成</option>
+          <option value="cancelled">已取消</option>
+        </select>
+        <button class="btn btn-sm" onclick="exportAppointments()">📥 导出</button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>#</th><th>姓名</th><th>电话</th><th>科室</th><th>医师</th><th>日期</th><th>状态</th><th>操作</th></tr>
+          </thead>
+          <tbody id="appointmentsBody"></tbody>
+        </table>
+      </div>
+      <div class="pagination" id="appointmentsPagination"></div>
+    </div>
+
+    <!-- 医师管理 -->
+    <div class="admin-body" id="tab-doctors-mgr">
+      <div class="admin-toolbar">
+        <button class="btn btn-sm btn-primary" onclick="openDoctorModal()">➕ 添加医师</button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>姓名</th><th>职称</th><th>科室</th><th>擅长</th><th>出诊日</th><th>状态</th><th>操作</th></tr>
+          </thead>
+          <tbody id="doctorsMgrBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 统计 -->
+    <div class="admin-body" id="tab-stats">
+      <div class="stats-grid">
+        <div class="stats-card">
+          <h4>今日预约</h4>
+          <p class="stats-big" id="sTodayBookings">--</p>
+        </div>
+        <div class="stats-card">
+          <h4>本周患者</h4>
+          <p class="stats-big" id="sWeekPatients">--</p>
+        </div>
+        <div class="stats-card">
+          <h4>本月处方</h4>
+          <p class="stats-big" id="sPrescriptions">--</p>
+        </div>
+        <div class="stats-card">
+          <h4>本月收入</h4>
+          <p class="stats-big" id="sRevenue">--</p>
+        </div>
+        <div class="stats-card wide">
+          <h4>科室分布</h4>
+          <div class="chart-placeholder" style="margin-top:12px">科室分布图表</div>
+        </div>
+        <div class="stats-card wide">
+          <h4>月度趋势</h4>
+          <div class="chart-placeholder" style="margin-top:12px">月度趋势图表</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 医师弹窗 -->
+<div class="modal-overlay" id="doctorModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>添加 / 编辑医师</h3>
+      <button class="modal-close" onclick="closeDoctorModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group"><label>姓名</label><input type="text" id="docName" placeholder="医师姓名"></div>
+      <div class="form-row">
+        <div class="form-group"><label>职称</label>
+          <select id="docTitle"><option>主任医师</option><option>副主任医师</option><option>主治医师</option></select>
+        </div>
+        <div class="form-group"><label>科室</label>
+          <select id="docDept">
+            <option value="internal">中医内科</option>
+            <option value="acupuncture">针灸推拿科</option>
+            <option value="bone">骨伤科</option>
+            <option value="derma">皮肤科</option>
+            <option value="women">妇科</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group"><label>擅长领域</label><input type="text" id="docSpecialty" placeholder="如：慢性胃炎、失眠、颈椎病"></div>
+      <div class="form-group">
+        <label>出诊时间</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="周一"> 周一</label>
+          <label><input type="checkbox" value="周二"> 周二</label>
+          <label><input type="checkbox" value="周三"> 周三</label>
+          <label><input type="checkbox" value="周四"> 周四</label>
+          <label><input type="checkbox" value="周五"> 周五</label>
+          <label><input type="checkbox" value="周六"> 周六</label>
+          <label><input type="checkbox" value="周日"> 周日</label>
+        </div>
+      </div>
+      <div class="form-group"><label>简介</label><textarea id="docBio" rows="3" placeholder="医师简介"></textarea></div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" onclick="closeDoctorModal()">取消</button>
+      <button class="btn btn-primary" onclick="saveDoctor()">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
